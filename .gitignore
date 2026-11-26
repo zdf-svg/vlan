@@ -1,0 +1,9 @@
+.runtime/
+.venv/
+__pycache__/
+web/node_modules/
+web/dist/
+
+.mimosa/
+
+.mimosa/
